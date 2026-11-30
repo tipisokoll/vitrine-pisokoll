@@ -1,0 +1,160 @@
+{
+    "versao":  "20261130-151407",
+    "arquivos":  [
+                     {
+                         "p":  "fichas.js",
+                         "sha256":  "48e04dde467ed2347361208f337e32e4ac06fce9be2c94b983344858b5e966e4",
+                         "bytes":  314876
+                     },
+                     {
+                         "p":  "index.html",
+                         "sha256":  "250dca6241cfa3c39d438b191871a556c15d1cb4ae4ac2912dd9e3a9d836006e",
+                         "bytes":  91738
+                     },
+                     {
+                         "p":  "produtos.js",
+                         "sha256":  "ffece4a96746147a9305c5c098f6fc5d2ac7fddf9da3a93ba537493a694d43df",
+                         "bytes":  9129
+                     },
+                     {
+                         "p":  "imagens/ac-1.webp",
+                         "sha256":  "d7b5b86693649345265b76717f16202958d596251f72a4a478a48dcf77852d76",
+                         "bytes":  58996
+                     },
+                     {
+                         "p":  "imagens/ac3-10em1-branca.webp",
+                         "sha256":  "021ff7062cf79cec58fc59c52c094b4901a019748c3d4daa6007aa4ede338edf",
+                         "bytes":  65004
+                     },
+                     {
+                         "p":  "imagens/ac3-10em1-cinza.webp",
+                         "sha256":  "546d4bf9f549ef1c654f7b343694f5a5d6533ece654de3deb17474274db7a0bc",
+                         "bytes":  72742
+                     },
+                     {
+                         "p":  "imagens/ac3-7em1-branca.webp",
+                         "sha256":  "01ae69365558c8e974f61c2560644bdf526203782fcadaab6da23d2d2da0de70",
+                         "bytes":  63406
+                     },
+                     {
+                         "p":  "imagens/ac3-7em1-cinza.webp",
+                         "sha256":  "2e214f3e3d63d92d704bb0eb1cd464c941ef4dc5af7f2cded9bf97b9e4699ffd",
+                         "bytes":  58260
+                     },
+                     {
+                         "p":  "imagens/autonivelante.webp",
+                         "sha256":  "029bc98cdd94bc3ff8be0a538550e7cb3899ccb9ca162afbcdf7a5702d296ab6",
+                         "bytes":  42914
+                     },
+                     {
+                         "p":  "imagens/logo-pisokoll-branco.png",
+                         "sha256":  "c978b2695b676c10148833ae88193477e45a79c72948cc2d2a9e7dc3c55e716a",
+                         "bytes":  30026
+                     },
+                     {
+                         "p":  "imagens/massa-pronta.webp",
+                         "sha256":  "777b71dc8593e08a0d6c4dc603a337b2eabbd6bfb162fb32025233ef1be598ca",
+                         "bytes":  49814
+                     },
+                     {
+                         "p":  "imagens/nivelakoll-cunha.webp",
+                         "sha256":  "7b754246b820165dee508073b1bd3f3bcc0dd83347857d6eaad28ea893f679ba",
+                         "bytes":  55530
+                     },
+                     {
+                         "p":  "imagens/nivelakoll-espacador.webp",
+                         "sha256":  "dad87f6b76b7994eebb4c6cee36e0fd39f09faf47cdeabf2857e81182709885a",
+                         "bytes":  57256
+                     },
+                     {
+                         "p":  "imagens/nivelakoll.webp",
+                         "sha256":  "05f0d108c9895e1e8e8835ee3b0167f46bc53d35aaf575544dc0c1c479a0bb54",
+                         "bytes":  82328
+                     },
+                     {
+                         "p":  "imagens/porcelanato-flex.webp",
+                         "sha256":  "acf59519aaa640798ecf1f1a4f8bc128b5a340a15cd843f93734a5ffac392ed1",
+                         "bytes":  57420
+                     },
+                     {
+                         "p":  "imagens/primer-capa.webp",
+                         "sha256":  "aca694a5f4fde66a1c6af6cac6aa2c5e7c7572f37ead597cd8ed08c56ec39534",
+                         "bytes":  50376
+                     },
+                     {
+                         "p":  "imagens/primer.webp",
+                         "sha256":  "96f0fba96d28215a93e1aa3583f44b1196992e06a48b7cdc391d139e5edda46e",
+                         "bytes":  82242
+                     },
+                     {
+                         "p":  "imagens/pu40.webp",
+                         "sha256":  "3f45869c4abed2ca19ae7489aa24edfe3de184adb9224f2fc34d9876d407950d",
+                         "bytes":  48638
+                     },
+                     {
+                         "p":  "imagens/rejunte-acrilico-1kg.webp",
+                         "sha256":  "8e4f69ed3f334afacefa2d7286bd722b76946d1c746d300dd6afd5cf797a8f60",
+                         "bytes":  48584
+                     },
+                     {
+                         "p":  "imagens/rejunte-acrilico-2kg.webp",
+                         "sha256":  "823b50ad8b33ce9792f4705de43cf3c8a0071b3f7c5b8b9ff82b31d2d6b7a292",
+                         "bytes":  72982
+                     },
+                     {
+                         "p":  "imagens/rejunte-resinado-1kg.webp",
+                         "sha256":  "8e33ad63311abdacc74640bfa56504cb4c8f17b6429dd85bf35ab2cec3f7b175",
+                         "bytes":  39130
+                     },
+                     {
+                         "p":  "imagens/rejunte-resinado-2kg.webp",
+                         "sha256":  "933d6ea8eaa784c48e1ef4018606ca536ff4b31890914111626d6b77f526790c",
+                         "bytes":  95312
+                     },
+                     {
+                         "p":  "imagens/rejunte-resinado-5kg.webp",
+                         "sha256":  "421b444be9862ff3a3ec5cee8bdb43bad79a1a1ee018695e05a35f3fa1564346",
+                         "bytes":  85314
+                     },
+                     {
+                         "p":  "imagens/selo-colou-ficou.png",
+                         "sha256":  "22227e4a6d0d1b6c4c9b81b1c1459f62296758f7ad342d1d8c7f2466f60bf469",
+                         "bytes":  85484
+                     },
+                     {
+                         "p":  "imagens/superflex.webp",
+                         "sha256":  "16bd9be8c4b8d10e29a46acf36304e2e14ec08301aab2bc2050b1ac3d457d858",
+                         "bytes":  71026
+                     },
+                     {
+                         "p":  "imagens/telhakoll.webp",
+                         "sha256":  "625e839af31e77acd755730c9baf7425be0eec6f758da39aa88ca49c212f5720",
+                         "bytes":  55838
+                     },
+                     {
+                         "p":  "imagens/ultrafix.webp",
+                         "sha256":  "73e42f0d87a7347499508ca974c047cbf8225215c7a7cc4a023ec67e2e308808",
+                         "bytes":  53776
+                     },
+                     {
+                         "p":  "imagens/vedakoll-1000.webp",
+                         "sha256":  "b17f990106cf846bd77718f9626a06808ee0a9ac350b473d9a36df7cd0f93e21",
+                         "bytes":  115446
+                     },
+                     {
+                         "p":  "imagens/vedakoll-7000.webp",
+                         "sha256":  "f37ff4d8ce0a93d216b138ceabf70c0e2bb95bb0c30045afdae6cbb416b58424",
+                         "bytes":  124306
+                     },
+                     {
+                         "p":  "libs/qrcode.js",
+                         "sha256":  "18ae399f81182bc9de916e9c77b195df20cc58d6f2d55a62b085a299f1bf1780",
+                         "bytes":  56694
+                     }
+                 ],
+    "launcher":  {
+                     "versionCode":  4,
+                     "apk":  "launcher/GrafiteLauncher.apk",
+                     "sha256":  "1a5340ef1bf60de9cd429146e0d84db7c59d2fa270f83be85f1d89ca8f97d5ca"
+                 }
+}
