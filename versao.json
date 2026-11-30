@@ -1,5 +1,5 @@
 {
-    "versao":  "20261130-152324",
+    "versao":  "20261130-153020",
     "arquivos":  [
                      {
                          "p":  "fichas.js",
@@ -8,8 +8,8 @@
                      },
                      {
                          "p":  "index.html",
-                         "sha256":  "250dca6241cfa3c39d438b191871a556c15d1cb4ae4ac2912dd9e3a9d836006e",
-                         "bytes":  91738
+                         "sha256":  "698253d5805eadab05dcf16d89c864528a2deb9db39ce870dd42306e811a9276",
+                         "bytes":  92310
                      },
                      {
                          "p":  "produtos.js",
@@ -153,8 +153,8 @@
                      }
                  ],
     "launcher":  {
-                     "versionCode":  4,
+                     "versionCode":  5,
                      "apk":  "launcher/GrafiteLauncher.apk",
-                     "sha256":  "1a5340ef1bf60de9cd429146e0d84db7c59d2fa270f83be85f1d89ca8f97d5ca"
+                     "sha256":  "1affb2ce92e4278b0114fb9314b5480a628763cb0e87691c9852b542f12db89c"
                  }
 }

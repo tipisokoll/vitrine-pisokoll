@@ -25,13 +25,13 @@
   .oculto { display: none !important; }
 
   /* =================== VITRINE (carrossel) =================== */
-  #vitrine { position: fixed; inset: 0; overflow: hidden;
+  #vitrine { position: fixed; top: 0; right: 0; bottom: 0; left: 0; overflow: hidden;
     background: radial-gradient(ellipse at 28% 50%, var(--blue-2) 0%, var(--blue) 35%, var(--navy) 75%, var(--ink) 100%); }
   #vitrine::before, #vitrine::after { content: ""; position: absolute; top: -20%; height: 140%; transform: skewX(-24deg); }
   #vitrine::before { right: 8%; width: 7vw; background: rgba(255,255,255,.04); }
   #vitrine::after { right: 17%; width: 2vw; background: rgba(246,217,15,.10); }
 
-  .slide { position: absolute; inset: 0; display: flex; align-items: center; visibility: hidden; opacity: 0;
+  .slide { position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: flex; align-items: center; visibility: hidden; opacity: 0;
     transition: opacity .8s ease, visibility 0s .8s; }
   .slide.ativo { visibility: visible; opacity: 1; transition: opacity .8s ease; }
   .slide .foto { position: relative; flex: 0 0 50%; height: 100%; display: flex; align-items: center; justify-content: center; padding: 14vh 3vw 16vh 6vw; }
@@ -76,7 +76,7 @@
   @keyframes pulsa { 0%,100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.05); } }
 
   /* =================== APP =================== */
-  #app { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); }
+  #app { position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); }
   header { flex: 0 0 auto; display: flex; align-items: center; gap: 1rem; padding: .7rem 1.4rem; background: var(--navy); color: #fff; }
   header img { height: 2rem; }
   nav { display: flex; gap: .5rem; margin-left: auto; }
@@ -85,7 +85,7 @@
   nav button.ativo { background: var(--yellow); color: var(--navy); }
   nav button.sair { background: transparent; border: 2px solid rgba(255,255,255,.35); }
   main { flex: 1; position: relative; overflow: hidden; }
-  .tela { position: absolute; inset: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 1.4rem 1.6rem 3rem; }
+  .tela { position: absolute; top: 0; right: 0; bottom: 0; left: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 1.4rem 1.6rem 3rem; }
   .tela.entra { animation: aparece .25s ease; }
   @keyframes aparece { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   h2.titulo { font-size: 1.7rem; font-weight: 900; color: var(--navy); }
@@ -213,7 +213,7 @@
   .btn-zap:active { transform: scale(.98); }
 
   /* ---- Janela do WhatsApp ---- */
-  #modal { position: fixed; inset: 0; z-index: 60; background: rgba(5,12,40,.6); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  #modal { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 60; background: rgba(5,12,40,.6); display: flex; align-items: center; justify-content: center; padding: 1rem; }
   .modal-caixa { position: relative; width: min(26rem, 100%); max-height: 100%; overflow-y: auto; background: #fff; color: var(--ink); border-radius: 22px;
     padding: 1.3rem 1.4rem 1.2rem; box-shadow: 0 20px 50px rgba(0,0,0,.4); animation: aparece .2s ease; }
   .modal-caixa h3 { font-size: 1.25rem; color: var(--navy); font-weight: 900; padding-right: 2.5rem; }
@@ -383,6 +383,14 @@
       background: var(--navy); color: #fff; padding: .8rem 1.6rem; box-shadow: 0 -6px 18px rgba(10,28,95,.25); }
     .pl-barra b { color: var(--yellow); font-size: 1.4rem; margin-left: .4rem; }
     .pl-barra button { background: var(--yellow); color: var(--navy); font-weight: 900; padding: .7em 1.3em; min-height: 46px; border-radius: 999px; }
+  }
+
+  /* Compatibilidade com tablets de motor antigo (WebView/Chrome < 88): sem aspect-ratio */
+  @supports not (aspect-ratio: 1) {
+    .card .thumb { height: 0; padding-bottom: 100% !important; position: relative; }
+    .card .thumb > img { position: absolute; top: 9%; left: 9%; width: 82%; height: 82%; object-fit: contain; }
+    .pd-foto { min-height: 40vh; }
+    .amostra i { height: 0; padding-bottom: 71%; display: block; }
   }
 </style>
 </head>
