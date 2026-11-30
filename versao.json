@@ -1,5 +1,5 @@
 {
-    "versao":  "20261130-151407",
+    "versao":  "20261130-152324",
     "arquivos":  [
                      {
                          "p":  "fichas.js",
@@ -83,8 +83,8 @@
                      },
                      {
                          "p":  "imagens/primer.webp",
-                         "sha256":  "96f0fba96d28215a93e1aa3583f44b1196992e06a48b7cdc391d139e5edda46e",
-                         "bytes":  82242
+                         "sha256":  "1e0afaf45b10879cd1c902f51edc9153b95ebdb1d8d78ba19bbb525766cf7817",
+                         "bytes":  71266
                      },
                      {
                          "p":  "imagens/pu40.webp",
