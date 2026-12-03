@@ -1106,7 +1106,7 @@ var FICHAS = {
   "especificacoes": [
    [
     "Embalagem",
-    "Baldes de 18 kg e galão de 3,6 kg"
+    "Galão de 3,6 kg"
    ],
    [
     "Vantagem",
@@ -1117,7 +1117,7 @@ var FICHAS = {
    {
     "id": "detalhes",
     "titulo": "Visão geral",
-    "html": "<div class=\"container pd2\"> <div> <h2>Descrição</h2> <div class=\"desc\"><p>O UltraFix é um adesivo polimérico para argamassas e chapiscos: um aditivo à base de PVA, desenvolvido para melhorar a aderência de argamassas e chapiscos cimentícios em superfícies diversas, como concreto, reboco e alvenaria.</p><p>A utilização desse adesivo proporciona maior flexibilidade à argamassa e ao chapisco, além de melhorar suas propriedades de resistência ao desgaste e à abrasão.</p></div> </div> <div> <h2>Resumo técnico</h2> <table class=\"spec-table\"><caption class=\"sr-only\">Especificações – Ultrafix</caption><tbody><tr><th>Disponível em</th><td>Baldes de 18 kg e galão de 3,6 kg</td></tr></tbody></table> </div> </div>"
+    "html": "<div class=\"container pd2\"> <div> <h2>Descrição</h2> <div class=\"desc\"><p>O UltraFix é um adesivo polimérico para argamassas e chapiscos: um aditivo à base de PVA, desenvolvido para melhorar a aderência de argamassas e chapiscos cimentícios em superfícies diversas, como concreto, reboco e alvenaria.</p><p>A utilização desse adesivo proporciona maior flexibilidade à argamassa e ao chapisco, além de melhorar suas propriedades de resistência ao desgaste e à abrasão.</p></div> </div> <div> <h2>Resumo técnico</h2> <table class=\"spec-table\"><caption class=\"sr-only\">Especificações – Ultrafix</caption><tbody><tr><th>Disponível em</th><td>Galão de 3,6 kg</td></tr></tbody></table> </div> </div>"
    },
    {
     "id": "onde-usar",
@@ -1137,7 +1137,7 @@ var FICHAS = {
    {
     "id": "armazenamento",
     "titulo": "Armazenamento",
-    "html": "<div class=\"container\"><div class=\"section-head\"><div><h2>Armazenamento, validade e segurança</h2></div></div><div class=\"d-grid two\"><div class=\"d-card\"><h3> Embalagem, armazenagem e validade</h3><p class=\"emb\"> Embalagens no site: <b>Baldes de 18 kg e galão de 3,6 kg</b></p><ul class=\"ck\"><li>O Vedakoll Ultrafix é fornecido em baldes de 18L e galões de 3,6L;</li><li>Armazene em local coberto, seco e arejado, sobre estrado elevado do solo;</li><li>Empilhamento máximo em paletes de 4 baldes;</li><li>A validade é de 12 meses quando fechado, apartir da data de fabricação, se mantida na embalagem origianal e quando respeitadas as condições de armazenamento;</li></ul></div><div class=\"d-card safety\"><h3> Cuidados e segurança</h3><p>Embora impermeabilizante não apresente riscos significativos de contaminação, seu manuseio deve ser realizado com os devidos cuidados, conforme as normas de segurança. É imprescindível a utilização de Equipamentos de Proteção Individual (EPIs), tais como luvas, óculos de proteção, máscara contra poeira e botas de segurança.</p><p>Em caso de contato com os olhos, lavar imediatamente com água limpa e em abundância e procurar atendimento médico. Em caso de ingestão acidental, procurar assistência médica imediatamente, levando a embalagem ou rótulo do produto, se possível.</p><p>Para informações detalhadas sobre medidas de higiene, segurança do trabalho, inflamabilidade, toxicidade, procedimentos de limpeza e descarte de resíduos, recomenda-se a consulta à Ficha de Dados de Segurança (FDS) correspondente ao produto.</p></div></div></div>"
+    "html": "<div class=\"container\"><div class=\"section-head\"><div><h2>Armazenamento, validade e segurança</h2></div></div><div class=\"d-grid two\"><div class=\"d-card\"><h3> Embalagem, armazenagem e validade</h3><p class=\"emb\"> Embalagens no site: <b>Galão de 3,6 kg</b></p><ul class=\"ck\"><li>O Vedakoll Ultrafix é fornecido em galões de 3,6L;</li><li>Armazene em local coberto, seco e arejado, sobre estrado elevado do solo;</li><li>A validade é de 12 meses quando fechado, apartir da data de fabricação, se mantida na embalagem origianal e quando respeitadas as condições de armazenamento;</li></ul></div><div class=\"d-card safety\"><h3> Cuidados e segurança</h3><p>Embora impermeabilizante não apresente riscos significativos de contaminação, seu manuseio deve ser realizado com os devidos cuidados, conforme as normas de segurança. É imprescindível a utilização de Equipamentos de Proteção Individual (EPIs), tais como luvas, óculos de proteção, máscara contra poeira e botas de segurança.</p><p>Em caso de contato com os olhos, lavar imediatamente com água limpa e em abundância e procurar atendimento médico. Em caso de ingestão acidental, procurar assistência médica imediatamente, levando a embalagem ou rótulo do produto, se possível.</p><p>Para informações detalhadas sobre medidas de higiene, segurança do trabalho, inflamabilidade, toxicidade, procedimentos de limpeza e descarte de resíduos, recomenda-se a consulta à Ficha de Dados de Segurança (FDS) correspondente ao produto.</p></div></div></div>"
    },
    {
     "id": "faq",

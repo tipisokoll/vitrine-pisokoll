@@ -114,8 +114,8 @@ var PRODUTOS = [
     preco: "", ficha: "vedakoll-7000", imagem: "imagens/vedakoll-7000.webp" },
 
   { nome: "Ultrafix", linha: "impermeabilizantes", categoria: "Aditivo",
-    descricao: "Aditivo à base de PVA que melhora a aderência de argamassas e chapiscos em concreto, reboco e alvenaria.",
-    preco: "", ficha: "ultrafix", imagem: "imagens/ultrafix.webp" },
+    descricao: "Aditivo à base de PVA que melhora a aderência de argamassas e chapiscos em concreto, reboco e alvenaria. Galão de 3,6 kg.",
+    preco: "", ficha: "ultrafix", imagem: "imagens/ultrafix-galao.webp" },   // o balde de 18 kg saiu de linha
 
   { nome: "PU 40 Multiuso", linha: "impermeabilizantes", categoria: "Selante",
     descricao: "Selante elástico multifuncional para vedações e calafetações em superfícies verticais e horizontais.",

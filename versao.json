@@ -1,20 +1,20 @@
 {
-    "versao":  "20261203-083938",
+    "versao":  "20261203-093644",
     "arquivos":  [
                      {
                          "p":  "fichas.js",
-                         "sha256":  "48e04dde467ed2347361208f337e32e4ac06fce9be2c94b983344858b5e966e4",
-                         "bytes":  314876
+                         "sha256":  "1612fcf42265cb053106721f5ffd2e92e0c5ed79c28602d4d697d7f2b2cd2532",
+                         "bytes":  314753
                      },
                      {
                          "p":  "index.html",
-                         "sha256":  "c402372f215a97a7fc5245181f32cd8d981f17244a5dbda25a529f94ccb7c11a",
-                         "bytes":  92563
+                         "sha256":  "7715bc46ef1045f31f9ad9aa71073f7be11826f7f6533145115de64466309f81",
+                         "bytes":  92553
                      },
                      {
                          "p":  "produtos.js",
-                         "sha256":  "ffece4a96746147a9305c5c098f6fc5d2ac7fddf9da3a93ba537493a694d43df",
-                         "bytes":  9129
+                         "sha256":  "1d0805962f3990fa568214bd43b57778aab040d2c60ea4ff1e45ccc81bd84ee4",
+                         "bytes":  9189
                      },
                      {
                          "p":  "imagens/ac-1.webp",
@@ -130,6 +130,11 @@
                          "p":  "imagens/telhakoll.webp",
                          "sha256":  "625e839af31e77acd755730c9baf7425be0eec6f758da39aa88ca49c212f5720",
                          "bytes":  55838
+                     },
+                     {
+                         "p":  "imagens/ultrafix-galao.webp",
+                         "sha256":  "345527b19f0574ac310477b221a32c5e9c1510a6de8600fa516e22adfa68b53c",
+                         "bytes":  45240
                      },
                      {
                          "p":  "imagens/ultrafix.webp",
