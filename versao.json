@@ -1,5 +1,5 @@
 {
-    "versao":  "20261203-093644",
+    "versao":  "20261203-093851",
     "arquivos":  [
                      {
                          "p":  "fichas.js",
@@ -13,8 +13,8 @@
                      },
                      {
                          "p":  "produtos.js",
-                         "sha256":  "1d0805962f3990fa568214bd43b57778aab040d2c60ea4ff1e45ccc81bd84ee4",
-                         "bytes":  9189
+                         "sha256":  "7297f8517fb92b3b5b39ac3c8693e920f08b0e01d0551dd7c755c3b3bcd0c993",
+                         "bytes":  9196
                      },
                      {
                          "p":  "imagens/ac-1.webp",
@@ -115,6 +115,11 @@
                          "p":  "imagens/rejunte-resinado-5kg.webp",
                          "sha256":  "421b444be9862ff3a3ec5cee8bdb43bad79a1a1ee018695e05a35f3fa1564346",
                          "bytes":  85314
+                     },
+                     {
+                         "p":  "imagens/selo-colou-ficou-branco.png",
+                         "sha256":  "8365aee0633518882c3ed3c3e5f9fa058e4efa4aedfa264810778ee539589f63",
+                         "bytes":  83286
                      },
                      {
                          "p":  "imagens/selo-colou-ficou.png",

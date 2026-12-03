@@ -14,7 +14,7 @@
 var CONFIG = {
   senhaAdmin: "",       // senha do administrador (5 toques no canto superior esquerdo da tela)
   logo: "imagens/logo-pisokoll-branco.png",
-  selo: "imagens/selo-colou-ficou.png",
+  selo: "imagens/selo-colou-ficou-branco.png",
   segundosPorSlide: 7,
   segundosInatividade: 90,  // sem toque por esse tempo, volta para a vitrine
 
